@@ -1,7 +1,3 @@
-[![Zhilin Chen · Java / Python / TypeScript · 五栋楼的金色轮廓来自 LeetCode 218 的第一组样例](./assets/skyline.svg)](https://github.com/doocs/leetcode/pull/6383)
-
-你好，我是 **Zhilin**。我把 [LeetCode 218「天际线问题」](https://github.com/doocs/leetcode/pull/6383)的第一组样例画成了页头。金线上的 7 个点来自我的 Java 题解。
-
 ## 已合并的开源贡献
 
 **[anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)** · TypeScript
