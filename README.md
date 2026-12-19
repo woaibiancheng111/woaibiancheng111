@@ -1,6 +1,6 @@
 [![Zhilin Chen · Java / Python / TypeScript · 五栋楼的金色轮廓来自 LeetCode 218 的第一组样例](./assets/skyline.svg)](https://github.com/doocs/leetcode/pull/6383)
 
-你好，我是 **Zhilin**。页头的五栋楼取自 [LeetCode 218「天际线问题」](https://github.com/doocs/leetcode/pull/6383)的第一组样例。金线上的 7 个亮点，就是我的 Java 题解算出的关键点。
+你好，我是 **Zhilin**。我把 [LeetCode 218「天际线问题」](https://github.com/doocs/leetcode/pull/6383)的第一组样例画成了页头。金线上的 7 个点来自我的 Java 题解。
 
 ## 已合并的开源贡献
 
@@ -12,7 +12,7 @@
 
 **[doocs/leetcode](https://github.com/doocs/leetcode)** · Java
 
-- [#6383 天际线问题](https://github.com/doocs/leetcode/pull/6383)　补充中英文题解的 Java 实现，用扫描线和最大堆在 O(n log n) 时间内求出轮廓。另用 46,375 组穷举用例和 10,000 组随机用例与暴力解法比对。
+- [#6383 天际线问题](https://github.com/doocs/leetcode/pull/6383)　为中英文题解补上 Java 实现，用扫描线和最大堆在 O(n log n) 时间内求出轮廓。我用 46,375 组穷举用例和 10,000 组随机用例逐一对照暴力解法，结果全部一致。
 
 ## 个人项目
 
